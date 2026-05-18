@@ -1,0 +1,5 @@
+compression_ratio,rank_percent,test_accuracy
+1.0,100,0.8687
+0.75,75,0.8497
+0.5,50,0.7271
+0.25,25,0.4125

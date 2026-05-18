@@ -1,0 +1,3 @@
+name,params,flops,cpu_latency_ms
+standard_conv,28279338,794513408,21.749865002930164
+depthwise_separable,3217226,92708864,9.510072004050016

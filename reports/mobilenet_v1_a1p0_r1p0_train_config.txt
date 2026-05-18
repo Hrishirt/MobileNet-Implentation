@@ -1,0 +1,1 @@
+{'data_dir': './data', 'batch_size': 128, 'num_workers': 0, 'epochs': 30, 'lr': 0.05, 'weight_decay': 4e-05, 'momentum': 0.9, 'device': 'cpu', 'image_size': 32, 'output_dir': './reports'}
